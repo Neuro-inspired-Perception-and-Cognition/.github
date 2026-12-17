@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/logo-dark.png">
-  <img src="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/profile/logo-light.png" width="320" alt="Neuro-inspired Perception and Cognition Lab">
+  <img src="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/profile/logo-dark.png" width="320" alt="Neuro-inspired Perception and Cognition Lab">
 </picture>
 
 **Brain-inspired sensing and computing for robots that see, attend and explore**
@@ -12,6 +12,10 @@ Department of Cybernetics · Faculty of Electrical Engineering · Czech Technica
 [![NPC Lab](https://img.shields.io/badge/🌐_NPC_Lab-0A66C2?style=for-the-badge)](https://giuliadangelo.github.io/html/npclab.html)
 [![Welcome Kit](https://img.shields.io/badge/Welcome_Kit-2E7D32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neuro-inspired-Perception-and-Cognition/WelcomeKit)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gvmdangelo)
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/npcteam.png" width="600" alt="NPC Lab team">
 </div>
 
 ---
