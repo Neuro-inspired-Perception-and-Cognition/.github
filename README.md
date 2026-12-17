@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/profile/logo-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/logo-dark.png">
   <img src="https://raw.githubusercontent.com/Neuro-inspired-Perception-and-Cognition/.github/main/profile/logo-light.png" width="320" alt="Neuro-inspired Perception and Cognition Lab">
 </picture>
 
