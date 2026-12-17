@@ -9,10 +9,9 @@
 
 Department of Cybernetics · Faculty of Electrical Engineering · Czech Technical University in Prague
 
-[![Website](https://img.shields.io/badge/Website-giuliadangelo.github.io-0A66C2?style=for-the-badge)](https://giuliadangelo.github.io/)
-[![Welcome Kit](https://img.shields.io/badge/Welcome_Kit-New_here%3F-2E7D32?style=for-the-badge)](https://github.com/Neuro-inspired-Perception-and-Cognition/WelcomeKit)
-[![YouTube](https://img.shields.io/badge/YouTube-@gvmdangelo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gvmdangelo)
-
+[![NPC Lab](https://img.shields.io/badge/🌐_NPC_Lab-0A66C2?style=for-the-badge)](https://giuliadangelo.github.io/html/npclab.html)
+[![Welcome Kit](https://img.shields.io/badge/Welcome_Kit-2E7D32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neuro-inspired-Perception-and-Cognition/WelcomeKit)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@gvmdangelo)
 </div>
 
 ---
