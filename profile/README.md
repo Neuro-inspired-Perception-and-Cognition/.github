@@ -30,7 +30,7 @@ Department of Cybernetics · Faculty of Electrical Engineering · Czech Technica
 ### Lab resources and links
 
 - [Group Meeting Presentations](https://drive.google.com/drive/folders/10y46YRDYpX8120cn_88xFo7eT78tfA6a?usp=sharing)
-- [Group Meeting schedule](PASTE_SCHEDULE_LINK_HERE)
+- [Group Meeting schedule](https://docs.google.com/spreadsheets/d/15yIYwf6jQ13v1Ioaexze2FvGvq-9Klin-LdFAj2oNec/edit?usp=sharing)
 - [Journal Club Presentations](https://drive.google.com/drive/folders/1chM8ZiZsV22edRh2bkC--4aNTqnaATou?usp=sharing)
 - [Journal Club schedule](https://docs.google.com/spreadsheets/d/1bsa4MY2IN0rdejYxiN6xf2wzLo9j1MGb_N1weqjQ1pk/edit?usp=sharing)
 
